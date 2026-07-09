@@ -1,0 +1,26 @@
+{
+  "name": "MonopolyMobile",
+  "displayName": "Monopoly Mobile",
+  "expo": {
+    "name": "Monopoly Mobile",
+    "slug": "monopoly-mobile-game",
+    "version": "1.0.0",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.monopolymobile.game"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.monopolymobile.game"
+    },
+    "web": {
+      "favicon": "./src/assets/images/favicon.png"
+    }
+  }
+}
